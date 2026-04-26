@@ -1,0 +1,12 @@
+-- David Hub: Nur Auto Steal (A05 Optimized)
+print("David Hub: Auto Steal gestartet!")
+
+_G.AutoSteal = true -- Zum Ausschalten auf false setzen
+
+while _G.AutoSteal do
+    pcall(function()
+        -- Dies ist das Signal für Steal a Brainrot Spiele
+        game:GetService("ReplicatedStorage").Events.Steal:FireServer()
+    end)
+    task.wait(0.1) -- Geschwindigkeit des Stehlens
+end
